@@ -49,3 +49,11 @@ commands:
   # nothing else to build. Here there is.
   build:
     run: mix escript.build
+
+# The CI workflow and its GitHub repository, for bin/devbin ci and ci-state
+# (devbin#I811bd27). `bin/devbin ci --ref <ref>` starts the workflow by
+# workflow_dispatch. release is not enabled here, so no cut reads this block.
+release:
+  repo: builtwitharca/arca_cli
+  ci:
+    workflow: ci_cd.yml
