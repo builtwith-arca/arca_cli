@@ -1,14 +1,20 @@
 name: Test
 
 on:
+  # A RELEASE TAG AND ON DEMAND ONLY (devbin#I811bd27). No branch push and no
+  # pull request starts a run. A release here is a v<version> tag. GitHub reads
+  # no path filter on a tag push, so the path filter went with the branch push.
   push:
-    branches: [ main, develop ]
-    # A push that only moves a board starts no run (devbin#0110). Path filters
-    # are not evaluated for pushes of tags, so this cannot suppress a release.
-    paths-ignore:
-      - 'intent/whiteboard/**'
-  pull_request:
-    branches: [ main, develop ]
+    tags: ['v*']
+  # ON DEMAND: `gh workflow run ci_cd.yml --ref <ref>`. Every workflow in the
+  # fleet takes the macos input. This workflow has no macOS job, so the input
+  # changes nothing here.
+  workflow_dispatch:
+    inputs:
+      macos:
+        description: Run the macOS leg (this workflow has none)
+        type: boolean
+        default: false
 
 env:
   MIX_ENV: test
@@ -16,19 +22,15 @@ env:
   ARCA_CLI_CONFIG_PATH: .arca_cli
   ARCA_CLI_CONFIG_FILE: config.json
 
-# SUPERSEDED RUNS ARE CANCELLED ON EVERY EVENT (hv's ruling of 2026-09-21;
-# devbin#0108 carries the reasoning).
-# This block used to cancel PULL REQUEST runs only: the group was keyed on the
-# ref while cancel-in-progress was an expression true only for pull_request, so
-# two pushes to main queued rather than superseding each other. It read as
-# compliant and was not.
-# The EVENT is part of the key because a push and an on-demand run share a ref,
-# and a group keyed on the ref alone lets each cancel the other. GitHub already
-# replaces a PENDING run in a group; cancel-in-progress adds the RUNNING one.
+# SUPERSEDED RUNS ARE CANCELLED (devbin#0108).
 #
-# No tag trigger is added here, deliberately: that trigger exists to carry a
-# macOS leg onto a release, and this repository has no macOS job. Adding one
-# would start runs the ruling never asked for.
+# THE EVENT IS PART OF THE KEY: a tag's push and a workflow_dispatch on that
+# tag share a ref, so a group keyed on the ref alone would let a dispatch
+# cancel the tag's run, or the tag's push cancel a dispatch's run. A newer
+# dispatch on one ref cancels the run that an older one started.
+#
+# GitHub already replaces a PENDING run in the same group. `cancel-in-progress`
+# adds the one that is RUNNING, which is where the minutes are.
 concurrency:
   group: ${{ github.workflow }}-${{ github.event_name }}-${{ github.ref }}
   cancel-in-progress: true
@@ -55,7 +57,7 @@ jobs:
           echo "::error::.tool-versions is missing -- it is the only source of the toolchain pin." >&2
           exit 1
         fi
-        echo "version=$(grep -h '^elixir ' .tool-versions | awk '{ print $2 }' | awk -F - '{print $1}')" >> $GITHUB_OUTPUT
+        echo "version=$(grep -h '^elixir ' .tool-versions | awk '{ print $2 }' | awk -F - '{print $1}')" >> "$GITHUB_OUTPUT"
 
     - name: Determine OTP version
       id: otp_version
@@ -64,7 +66,7 @@ jobs:
           echo "::error::.tool-versions is missing -- it is the only source of the toolchain pin." >&2
           exit 1
         fi
-        echo "version=$(grep -h '^erlang ' .tool-versions | awk '{ print $2 }')" >> $GITHUB_OUTPUT
+        echo "version=$(grep -h '^erlang ' .tool-versions | awk '{ print $2 }')" >> "$GITHUB_OUTPUT"
 
     - name: Set up Elixir
       uses: erlef/setup-beam@v1
