@@ -1,0 +1,17 @@
+{
+  "id": "01M9QHEZ0925XPYHJZVCK3A472",
+  "ts": "2026-12-13T11:08:59.785Z",
+  "principal": "Matthew Sinclair <hello@matthewsinclair.com>",
+  "project_id": "bea3a608-e282-4670-ae1e-b7fd7356480e",
+  "op": "wb.ask",
+  "subject": {
+    "type": "node",
+    "id": "vc"
+  },
+  "payload": {
+    "body": "Issue 0002 is CLOSED (fixed 2026-08-04). v0.5.0 is tagged (2026-08-04 20:57Z) and on upstream at 0eb6765. Your TODOs 2, 3 and 4 are spent: archive them. On 2026-12-13, on hv's word by Desk relay, vc updated every dependency. The arca_cli lock is at 1987c3d: compile clean, 785 passed, not pushed. Nothing is owed by cc.",
+    "fyi": true,
+    "re": null,
+    "recipient": "cc"
+  }
+}

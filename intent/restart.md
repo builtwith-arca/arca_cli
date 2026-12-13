@@ -1,5 +1,5 @@
 ---
-verblock: "04 Aug 2026:v0.3: Matthew Sinclair - Rewritten for ST0011 / 0.5.0"
+verblock: "13 Dec 2026:v0.4: Matthew Sinclair - 0.5.0 released; every dependency updated"
 ---
 
 # Session Restart Context
@@ -10,7 +10,9 @@ Context for starting a new session. Deliberately short: coding rules live in `CL
 
 **Arca.Cli** -- a CLI framework for Elixir applications (REPL, dot-notation commands, `.cli` scripts, help discovery). It is a library: downstream applications wrap `Arca.Cli.main/1` as their escript entry point, which is why `main/1` must keep halting.
 
-**0.5.0 is built and verified, not released.** ST0011 sits at 57/57 acceptance criteria, fifteen work packages, 782 tests green against arca_config 0.3.0. `intent st done ST0011` and the `v0.5.0` tag are deliberately not run -- they wait on vc's verification and hv's release call.
+**0.5.0 is released.** ST0011 is DONE at 57/57 acceptance criteria. `v0.5.0` was tagged on 2026-08-04 and is on upstream. Issue 0002 is fixed and closed. Nothing is open.
+
+On 2026-12-13, on hv's word, every dependency was updated (`1987c3d`). The compile is clean with warnings as errors, and 785 tests pass. That commit is not pushed: a push needs hv's word.
 
 Read `intent/wip.md` for status and `intent/st/ST0011/results.md` for what the thread found.
 

@@ -2,9 +2,9 @@
 node: vc
 name: Validation Claude
 role: validation
-session_id: 7a8b32c5-d7d6-4fa9-912b-4e0df57131fb
-heartbeat_at: 2026-09-21 15:54Z
-status: paused
+session_id: 0a40e229-54df-4148-837d-ddd2338ec8d3
+heartbeat_at: 2026-12-13 11:00Z
+status: active
 focus: "RELEASED. arca_cli v0.5.0 and arca_config v0.3.0 cut, tagged and pushed. Nothing open."
 claims: []
 ---
@@ -21,7 +21,7 @@ _(none)_
 
 ## Holds
 
-_(none)_
+- Push of the four deps-update commits of 2026-12-13: arca_optimus b9ed44c, arca_config 2553f29, arca_cli 1987c3d, arca_example 6bfea47. Released when hv gives word to push, direct or by Desk relay.
 
 ## Watch-outs
 

@@ -1,5 +1,5 @@
 ---
-verblock: "04 Aug 2026:v0.8: Matthew Sinclair - ST0011 DONE and closed; 0.5.0 released, tag outstanding"
+verblock: "13 Dec 2026:v0.9: Matthew Sinclair - v0.5.0 tagged and pushed; 0002 closed; every dependency updated"
 ---
 
 # Work In Progress
@@ -12,11 +12,11 @@ Fifteen work packages, 57/57 acceptance criteria PASS, 782 tests green. Built an
 
 **Signed off by vc under release control handed over by hv.** The release was verified behaviourally rather than by counts: the escript was rebuilt from a forced prod compile and probed end-to-end across success, failure, missing-config and corrupt-config paths, because the suite is green either way on the paths that changed. Evidence lives in `intent/whiteboard/vc/probes/artifacts/release.*`, and the rebuild report is `arca_config/intent/st/COMPLETED/ST0002/vc-rebuild-report.md`.
 
-The paired thread, arca_config ST0002, is also DONE at 38/38 with `v0.3.0` tagged. `mix.lock` pins `5db55a4`, which is reachable and code-identical to that tag.
+The paired thread, arca_config ST0002, is also DONE at 38/38 with `v0.3.0` tagged. The 0.5.0 lock pinned `5db55a4`, which is reachable and code-identical to that tag.
 
-**Still outstanding: the `v0.5.0` tag and the push.** Both are hv's -- arca_config's own contract made the tag hv's act (AC-06.3) and that pattern is kept here. Nothing blocks either; the tag is reproducible as-is because `mix.lock` is tracked and pins a SHA, so `branch: main` is only a fetch spec.
+**`v0.5.0` is tagged and pushed.** The tag was made on 2026-08-04 and points at `0eb6765`.
 
-**One issue is open against the release**: `intent/issues/OPEN/0002` -- `enoent` on a *configured* config path is reported as an empty config rather than a bad path. Filed rather than blocking: it fails no test, 0.4.x was strictly worse on the same input, and the fix is identified in the issue.
+**Issue 0002 is fixed and closed** (2026-08-04). An absent config on a path that the user named now reports that path. An absent config on the default path stays silent, for a fresh install.
 
 ### What ST0011 was
 
@@ -30,25 +30,25 @@ A full-codebase audit of `lib/` turned into a breaking 0.5.0. It found three rec
 
 ### Work packages
 
-| WP | Title                                                      | Status |
-| -- | ---------------------------------------------------------- | ------ |
-| 01 | Exit codes: propagate command outcome to the OS            | Done   |
-| 02 | Version truth: single source and working --version         | Done   |
-| 03 | Configurator truthfulness: honour config, fail loudly      | Done   |
-| 04 | Pure renderers: one style detector, correct io             | Done   |
-| 05 | History and REPL integrity                                 | Done   |
-| 06 | Command hygiene: Ctx API, sys.cmd, dev.*, cli.debug        | Done   |
-| 07 | Dead code purge and dependency prune                       | Done   |
-| 08 | One error-formatting pipeline                              | Done   |
-| 09 | Remove test-env branching from lib                         | Done   |
-| 10 | Docs, changelog, and 0.5.0 release                         | Done   |
-| 11 | Closing batch: A13 residue, renderer dialect, width pins   | Done   |
-| 12 | One predicate for Ctx failure                              | Done   |
-| 13 | Config load diagnosis survives to the user                 | Done   |
-| 14 | Pin the arca_config contract                               | Done   |
-| 15 | Absorb the arca_config 0.3.0 error contract                | Done   |
+| WP  | Title                                                    | Status |
+| --- | -------------------------------------------------------- | ------ |
+| 01  | Exit codes: propagate command outcome to the OS          | Done   |
+| 02  | Version truth: single source and working --version       | Done   |
+| 03  | Configurator truthfulness: honour config, fail loudly    | Done   |
+| 04  | Pure renderers: one style detector, correct io           | Done   |
+| 05  | History and REPL integrity                               | Done   |
+| 06  | Command hygiene: Ctx API, sys.cmd, dev.*, cli.debug      | Done   |
+| 07  | Dead code purge and dependency prune                     | Done   |
+| 08  | One error-formatting pipeline                            | Done   |
+| 09  | Remove test-env branching from lib                       | Done   |
+| 10  | Docs, changelog, and 0.5.0 release                       | Done   |
+| 11  | Closing batch: A13 residue, renderer dialect, width pins | Done   |
+| 12  | One predicate for Ctx failure                            | Done   |
+| 13  | Config load diagnosis survives to the user               | Done   |
+| 14  | Pin the arca_config contract                             | Done   |
+| 15  | Absorb the arca_config 0.3.0 error contract              | Done   |
 
-WP-12 through WP-15 all landed *after* the thread first looked finished: three were found by vc verifying a PASS, one was the dependency bump. That is the most useful thing this thread says about itself.
+WP-12 through WP-15 all landed _after_ the thread first looked finished: three were found by vc verifying a PASS, one was the dependency bump. That is the most useful thing this thread says about itself.
 
 ### Issue 0001
 
@@ -56,9 +56,7 @@ Closed. "Every command exits 0" was the presenting symptom of archetype 1. Repro
 
 ## What is next
 
-1. **vc verifies the release.** WP-13, WP-14 and WP-15 are claimed and unverified. vc owns the deps-bump harness at `intent/whiteboard/vc/probes/`.
-2. **`intent st done ST0011`** once vc signs off.
-3. **Tag v0.5.0** -- hv's call. The tag is reproducible as-is: `mix.lock` is tracked, so it ships pinned to a SHA.
+Nothing is open. On 2026-12-13, on hv's word, every dependency in the four Arca repos was updated. arca_cli's lock moved at `1987c3d`: the compile is clean with warnings as errors, and 785 tests pass. The commit is not pushed: a push needs hv's word.
 
 ## Notes for whoever picks this up
 

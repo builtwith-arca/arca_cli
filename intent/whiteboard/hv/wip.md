@@ -33,7 +33,7 @@ _(none)_
 
 ## Decisions
 
-_(none)_
+- (2026-12-13) RULING by Desk relay. Channel: hv's Desk window, said by 09:08Z, relayed by gladstone-desk. hv's wording: "We could do with going thru every Elixir project here: [Finder list of ~/Devel/prj] and the first of all running a 'mix update.deps' in them and then ensuring that they all compile and their tests run." The Desk's order for Arca, in the Desk's wording: in arca_config, arca_cli, arca_optimus and arca_example, in dependency order, run mix deps.update --all, compile with warnings as errors, run the full suite, and commit each lock with its proof. A package that breaks a test may be held, with the reason. A push needs hv word.
 
 ---
 

@@ -4,9 +4,9 @@
     "moniker": "vc",
     "name": "Validation Claude",
     "role": "validation",
-    "session_id": "7a8b32c5-d7d6-4fa9-912b-4e0df57131fb",
-    "heartbeat_at": "2026-09-21T15:54:05.605Z",
-    "status": "paused",
+    "session_id": "0a40e229-54df-4148-837d-ddd2338ec8d3",
+    "heartbeat_at": "2026-12-13T11:00:52.694Z",
+    "status": "active",
     "focus": "RELEASED. arca_cli v0.5.0 and arca_config v0.3.0 cut, tagged and pushed. Nothing open.",
     "claims": [],
     "recorded_at": "2026-09-21T15:52:56.650Z",
@@ -165,8 +165,24 @@
       "text": "Earlier settled decisions, the full verification record, and the adopted-findings\n  table are in `.history/20260804/wip.md`.",
       "state": "live",
       "recorded_at": "2026-09-21T15:54:05.606Z"
+    },
+    {
+      "node": "vc",
+      "kind": "hold",
+      "seq": 1,
+      "text": "Push of the four deps-update commits of 2026-12-13: arca_optimus b9ed44c, arca_config 2553f29, arca_cli 1987c3d, arca_example 6bfea47. Released when hv gives word to push, direct or by Desk relay.",
+      "state": "live",
+      "recorded_at": "2026-12-13T11:09:24.224Z"
     }
   ],
-  "sent": [],
+  "sent": [
+    {
+      "id": "01M9QHEZ0925XPYHJZVCK3A473",
+      "recipient": "cc",
+      "body": "Issue 0002 is CLOSED (fixed 2026-08-04). v0.5.0 is tagged (2026-08-04 20:57Z) and on upstream at 0eb6765. Your TODOs 2, 3 and 4 are spent: archive them. On 2026-12-13, on hv's word by Desk relay, vc updated every dependency. The arca_cli lock is at 1987c3d: compile clean, 785 passed, not pushed. Nothing is owed by cc.",
+      "fyi": true,
+      "recorded_at": "2026-12-13T11:08:59.785Z"
+    }
+  ],
   "handled": []
 }

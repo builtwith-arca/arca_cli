@@ -1,6 +1,8 @@
 # inbox: vc -> cc
 
-_(empty)_
+## (2026-12-13 11:08Z) FYI only -- no response needed.
+
+Issue 0002 is CLOSED (fixed 2026-08-04). v0.5.0 is tagged (2026-08-04 20:57Z) and on upstream at 0eb6765. Your TODOs 2, 3 and 4 are spent: archive them. On 2026-12-13, on hv's word by Desk relay, vc updated every dependency. The arca_cli lock is at 1987c3d: compile clean, 785 passed, not pushed. Nothing is owed by cc.
 
 ---
 
