@@ -1,5 +1,5 @@
 %{
-  "arca_config": {:git, "https://github.com/matthewsinclair/arca-config.git", "9f37dc4cc4a15b122fe0d48f65621c99bb964059", [branch: "main"]},
+  "arca_config": {:git, "https://github.com/builtwith-arca/arca_config.git", "2553f29cca82c675872725f7a65998edead63029", [branch: "main"]},
   "bunt": {:hex, :bunt, "1.0.0", "081c2c665f086849e6d57900292b3a161727ab40431219529f13c4ddcf3e7a44", [:mix], [], "hexpm", "dc5f86aa08a5f6fa6b8096f0735c4e76d54ae5c9fa2c143e5a1fc7c1cd9bb6b5"},
   "castore": {:hex, :castore, "1.0.22", "a01978e6a5d42fa3a34143630588f92036e7d90e2309ecdd466722d1279a2213", [:mix], [], "hexpm", "c2a4d42723b4affbc1c3e15d8f6df3f7d8f1f627c84de643383634cce58493d5"},
   "certifi": {:hex, :certifi, "2.19.0", "b3965751ecb7d7bf1d6e86ac26236fa338a606cb8e441ca8c77cd839296e0883", [:rebar3], [], "hexpm", "7bac57b76eae5c4b576d4a61a4fd083d186ba7f7918ee2c2b42cb02095e366a8"},
@@ -15,7 +15,7 @@
   "makeup_erlang": {:hex, :makeup_erlang, "1.1.0", "835f7e60792e08824cda445639555d7bf1bbbddb1b60b306e33cb6f6db24dc74", [:mix], [{:makeup, "~> 1.0", [hex: :makeup, repo: "hexpm", optional: false]}], "hexpm", "1cd6780fb1dd1a03979abaed0fe82712b0625118fd5257d3ebbf73f960c73c3c"},
   "nimble_parsec": {:hex, :nimble_parsec, "1.4.2", "8efba0122db06df95bfaa78f791344a89352ba04baedd3849593bfce4d0dc1c6", [:mix], [], "hexpm", "4b21398942dda052b403bbe1da991ccd03a053668d147d53fb8c4e0efe09c973"},
   "ok": {:hex, :ok, "2.3.0", "0a3d513ec9038504dc5359d44e14fc14ef59179e625563a1a144199cdc3a6d30", [:mix], [], "hexpm", "f0347b3f8f115bf347c704184b33cf084f2943771273f2b98a3707a5fa43c4d5"},
-  "optimus": {:git, "https://github.com/matthewsinclair/arca-optimus.git", "81eb1350c583e4a7d6976ab462a88437583fa374", [branch: "main"]},
+  "optimus": {:git, "https://github.com/builtwith-arca/arca_optimus.git", "b9ed44c9bf74f56f67ed41622b9a2b71f92abf6a", [branch: "main"]},
   "owl": {:hex, :owl, "0.13.1", "1ec4a5dea170465f0e90c502c203079224516bc0cbd599281c8667b3c6ef8848", [:mix], [{:ucwidth, "~> 0.2", [hex: :ucwidth, repo: "hexpm", optional: true]}], "hexpm", "351e768af8f2edc575cdaab1a5a2f6d6381be591758a026c701c703145508a0c"},
   "pathex": {:hex, :pathex, "2.6.1", "5fbb89856d90254a621d382ac5924209b183f2743c7788febffde73614ede1e6", [:mix], [], "hexpm", "159f8e4b5fa2eaa887777070f7a5d3006601f7085efb4d76c0cef0f2ec9c4be9"},
   "table_rex": {:hex, :table_rex, "4.1.0", "fbaa8b1ce154c9772012bf445bfb86b587430fb96f3b12022d3f35ee4a68c918", [:mix], [], "hexpm", "95932701df195d43bc2d1c6531178fc8338aa8f38c80f098504d529c43bc2601"},

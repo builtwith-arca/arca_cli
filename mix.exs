@@ -29,8 +29,8 @@ defmodule Arca.Cli.MixProject do
 
   defp deps do
     [
-      {:optimus, github: "matthewsinclair/arca-optimus", branch: "main", override: true},
-      {:arca_config, github: "matthewsinclair/arca-config", branch: "main", override: true},
+      {:optimus, github: "builtwith-arca/arca_optimus", branch: "main", override: true},
+      {:arca_config, github: "builtwith-arca/arca_config", branch: "main", override: true},
       {:jason, "~> 1.4"},
       {:owl, "~> 0.12"},
       {:ex_prompt, "~> 0.2"},
