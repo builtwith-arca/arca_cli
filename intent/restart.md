@@ -12,7 +12,7 @@ Context for starting a new session. Deliberately short: coding rules live in `CL
 
 **0.5.0 is released.** ST0011 is DONE at 57/57 acceptance criteria. `v0.5.0` was tagged on 2026-08-04 and is on upstream. Issue 0002 is fixed and closed. Nothing is open.
 
-On 2026-12-13, on hv's word, every dependency was updated (`1987c3d`). The compile is clean with warnings as errors, and 785 tests pass. That commit is not pushed: a push needs hv's word.
+On 2026-12-13, on hv's word, every dependency was updated (`1987c3d`) and pushed to upstream. The compile is clean with warnings as errors, and 785 tests pass.
 
 Read `intent/wip.md` for status and `intent/st/ST0011/results.md` for what the thread found.
 

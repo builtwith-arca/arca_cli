@@ -56,7 +56,7 @@ Closed. "Every command exits 0" was the presenting symptom of archetype 1. Repro
 
 ## What is next
 
-Nothing is open. On 2026-12-13, on hv's word, every dependency in the four Arca repos was updated. arca_cli's lock moved at `1987c3d`: the compile is clean with warnings as errors, and 785 tests pass. The commit is not pushed: a push needs hv's word.
+Nothing is open. On 2026-12-13, on hv's word, every dependency in the four Arca repos was updated. arca_cli's lock moved at `1987c3d`: the compile is clean with warnings as errors, and 785 tests pass. All four repos are pushed to upstream, on hv's word.
 
 ## Notes for whoever picks this up
 

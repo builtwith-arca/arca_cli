@@ -21,7 +21,7 @@ _(none)_
 
 ## Holds
 
-- Push of the four deps-update commits of 2026-12-13: arca_optimus b9ed44c, arca_config 2553f29, arca_cli 1987c3d, arca_example 6bfea47. Released when hv gives word to push, direct or by Desk relay.
+_(none)_
 
 ## Watch-outs
 

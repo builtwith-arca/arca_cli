@@ -171,7 +171,8 @@
       "kind": "hold",
       "seq": 1,
       "text": "Push of the four deps-update commits of 2026-12-13: arca_optimus b9ed44c, arca_config 2553f29, arca_cli 1987c3d, arca_example 6bfea47. Released when hv gives word to push, direct or by Desk relay.",
-      "state": "live",
+      "state": "archived",
+      "archived_at": "2026-12-13T11:16:14.044Z",
       "recorded_at": "2026-12-13T11:09:24.224Z"
     }
   ],
