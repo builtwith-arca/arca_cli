@@ -3,8 +3,8 @@ node: vc
 name: Validation Claude
 role: validation
 session_id: 0a40e229-54df-4148-837d-ddd2338ec8d3
-heartbeat_at: 2026-12-13 11:00Z
-status: active
+heartbeat_at: 2026-12-13 11:23Z
+status: paused
 focus: "RELEASED. arca_cli v0.5.0 and arca_config v0.3.0 cut, tagged and pushed. Nothing open."
 claims: []
 ---

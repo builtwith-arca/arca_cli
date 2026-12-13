@@ -1,20 +1,20 @@
 ---
-verblock: "13 Dec 2026:v0.4: Matthew Sinclair - 0.5.0 released; every dependency updated"
+verblock: "13 Dec 2026:v0.5: Matthew Sinclair - Folded; the Arca org is builtwith-arca"
 ---
 
 # Session Restart Context
 
-Context for starting a new session. Deliberately short: coding rules live in `CLAUDE.md` and the `in-*` skills, project structure in `AGENTS.md`, and the full ST0011 record in `intent/st/ST0011/`. This file holds what a new session needs that is not already written down elsewhere.
+Context for starting a new session. Deliberately short: coding rules live in `CLAUDE.md` and the `in-*` skills, project structure in `AGENTS.md`, and the full ST0011 record in the store (`intent st hydrate ST0011` puts its tree on disk). This file holds what a new session needs that is not already written down elsewhere.
 
 ## Where the project is
 
 **Arca.Cli** -- a CLI framework for Elixir applications (REPL, dot-notation commands, `.cli` scripts, help discovery). It is a library: downstream applications wrap `Arca.Cli.main/1` as their escript entry point, which is why `main/1` must keep halting.
 
-**0.5.0 is released.** ST0011 is DONE at 57/57 acceptance criteria. `v0.5.0` was tagged on 2026-08-04 and is on upstream. Issue 0002 is fixed and closed. Nothing is open.
+**The current release is 0.5.0** (`v0.5.0`). ST0011 is DONE at 57/57 acceptance criteria, and issue 0002 is fixed and closed. Nothing is open.
 
-On 2026-12-13, on hv's word, every dependency was updated (`1987c3d`) and pushed to upstream. The compile is clean with warnings as errors, and 785 tests pass.
+**The Arca repos live in the `builtwith-arca` GitHub org.** Each clone's `upstream` remote and the `github:` deps in `mix.exs` name that org. An old name (`builtwitharca`, `matthewsinclair/arca-*`) resolves only through a GitHub redirect.
 
-Read `intent/wip.md` for status and `intent/st/ST0011/results.md` for what the thread found.
+Read `intent/wip.md` for open work. The ST0011 thread's `results.md` says what the thread found.
 
 ## Start here
 

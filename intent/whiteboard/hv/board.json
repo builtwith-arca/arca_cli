@@ -27,6 +27,14 @@
       "text": "(2026-12-13) RULING, direct, in vc's session (arca_cli-vc), at 11:16Z. hv's wording: \"yes, push all four\". It answers vc's question: push main to upstream in arca_optimus, arca_config, arca_cli and arca_example, all fast-forward.",
       "state": "live",
       "recorded_at": "2026-12-13T11:16:14.022Z"
+    },
+    {
+      "node": "hv",
+      "kind": "decision",
+      "seq": 3,
+      "text": "(2026-12-13) RULING, direct, in vc's session (arca_cli-vc), at 11:20Z. hv's wording: \"yes, fix the remotes and the deps\". It answers vc's question: point the four upstream remotes at the builtwith-arca org, change the four github: deps in mix.exs, run the gates in arca_config, arca_cli and arca_example, and push those three repos.",
+      "state": "live",
+      "recorded_at": "2026-12-13T11:20:19.429Z"
     }
   ],
   "sent": [],

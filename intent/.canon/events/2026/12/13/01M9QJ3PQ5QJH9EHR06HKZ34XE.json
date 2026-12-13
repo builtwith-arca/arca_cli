@@ -1,0 +1,15 @@
+{
+  "id": "01M9QJ3PQ5QJH9EHR06HKZ34XE",
+  "ts": "2026-12-13T11:20:19.429Z",
+  "principal": "Matthew Sinclair <hello@matthewsinclair.com>",
+  "project_id": "bea3a608-e282-4670-ae1e-b7fd7356480e",
+  "op": "wb.decide",
+  "subject": {
+    "type": "node",
+    "id": "hv"
+  },
+  "payload": {
+    "kind": "decision",
+    "text": "(2026-12-13) RULING, direct, in vc's session (arca_cli-vc), at 11:20Z. hv's wording: \"yes, fix the remotes and the deps\". It answers vc's question: point the four upstream remotes at the builtwith-arca org, change the four github: deps in mix.exs, run the gates in arca_config, arca_cli and arca_example, and push those three repos."
+  }
+}

@@ -35,6 +35,7 @@ _(none)_
 
 - (2026-12-13) RULING by Desk relay. Channel: hv's Desk window, said by 09:08Z, relayed by gladstone-desk. hv's wording: "We could do with going thru every Elixir project here: [Finder list of ~/Devel/prj] and the first of all running a 'mix update.deps' in them and then ensuring that they all compile and their tests run." The Desk's order for Arca, in the Desk's wording: in arca_config, arca_cli, arca_optimus and arca_example, in dependency order, run mix deps.update --all, compile with warnings as errors, run the full suite, and commit each lock with its proof. A package that breaks a test may be held, with the reason. A push needs hv word.
 - (2026-12-13) RULING, direct, in vc's session (arca_cli-vc), at 11:16Z. hv's wording: "yes, push all four". It answers vc's question: push main to upstream in arca_optimus, arca_config, arca_cli and arca_example, all fast-forward.
+- (2026-12-13) RULING, direct, in vc's session (arca_cli-vc), at 11:20Z. hv's wording: "yes, fix the remotes and the deps". It answers vc's question: point the four upstream remotes at the builtwith-arca org, change the four github: deps in mix.exs, run the gates in arca_config, arca_cli and arca_example, and push those three repos.
 
 ---
 
